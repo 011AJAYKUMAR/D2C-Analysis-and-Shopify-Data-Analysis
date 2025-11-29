@@ -1,0 +1,97 @@
+[2025-11-28T20:31:23.923224+05:30] API /sync/products called
+[2025-11-28T20:31:27.217378+05:30]   → fetched 30 records for products
+[2025-11-28T20:33:25.584880+05:30] API /sync called. endpoints=['products', 'orders', 'customers'] full_refresh=True
+[2025-11-28T20:33:27.025169+05:30]   → fetched 21 records for orders
+[2025-11-28T20:33:28.471213+05:30]   → fetched 30 records for products
+[2025-11-28T20:33:29.603444+05:30]   → fetched 12 records for customers
+[2025-11-28T21:17:16.185414+05:30] API /upload-to-supabase called
+[2025-11-28T21:17:16.201163+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:17:18.261714+05:30] [ERROR] SUPABASE_URL or SUPABASE_KEY missing in .env
+[2025-11-28T21:17:18.263944+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:17:18.265942+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:17:18.268241+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:17:18.277926+05:30] [ERROR] SUPABASE_URL or SUPABASE_KEY missing in .env
+[2025-11-28T21:17:18.279912+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:17:18.290086+05:30] [ERROR] SUPABASE_URL or SUPABASE_KEY missing in .env
+[2025-11-28T21:17:18.293075+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:17:18.295084+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:17:18.296273+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:17:18.298556+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:23:33.791323+05:30] API /upload-to-supabase called
+[2025-11-28T21:23:33.796632+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:23:37.075293+05:30] [ERROR] Failed to upload to Supabase: {'message': "Could not find the table 'public.customers' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:23:37.075293+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:23:37.075293+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:23:37.075293+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:23:39.343567+05:30] [ERROR] Failed to upload to Supabase: {'message': "Could not find the table 'public.orders' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:23:39.343567+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:23:40.536278+05:30] [ERROR] Failed to upload to Supabase: {'message': "Could not find the table 'public.products' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:23:40.538291+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:23:40.538291+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:23:40.542724+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:23:40.542724+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:30:46.317054+05:30] API /upload-to-supabase called
+[2025-11-28T21:30:47.398701+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:30:50.316964+05:30] [ERROR] Failed to insert customers.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:30:50.316964+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:30:50.329324+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:30:50.332194+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:30:50.629045+05:30] [ERROR] Failed to insert orders.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:30:50.631080+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:30:51.034876+05:30] [ERROR] Failed to insert products.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:30:51.034876+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:30:51.040802+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:30:51.040802+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:30:51.046355+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:32:57.489657+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:33:00.684051+05:30] [ERROR] Failed to insert customers.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:33:00.684051+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:33:00.686264+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:33:00.686264+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:33:01.091078+05:30] [ERROR] Failed to insert orders.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:33:01.092072+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:33:01.192390+05:30] [ERROR] Failed to insert products.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:33:01.194399+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:33:01.195390+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:33:01.198884+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:33:01.200886+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:38:54.464074+05:30] API /upload-to-supabase called
+[2025-11-28T21:38:55.459058+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:38:57.765552+05:30] [ERROR] Failed to insert customers.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:38:57.767556+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:38:57.769556+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:38:57.771841+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:38:57.964331+05:30] [ERROR] Failed to insert orders.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:38:57.966336+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:38:58.170146+05:30] [ERROR] Failed to insert products.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:38:58.172134+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:38:58.174139+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:38:58.175133+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:38:58.176580+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:40:24.392196+05:30] [INFO] Table creation attempt: {'message': 'Could not find the function public.sql(query) in the schema cache', 'code': 'PGRST202', 'hint': None, 'details': 'Searched for the function public.sql with parameter query or with a single unnamed json/jsonb parameter, but no matches were found in the schema cache.'} (continuing anyway)
+[2025-11-28T21:40:24.395363+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:40:25.725738+05:30] [ERROR] Failed to insert customers.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:40:25.727889+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:40:25.730045+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:40:25.732027+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:40:25.851188+05:30] [ERROR] Failed to insert orders.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:40:25.853363+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:40:26.031965+05:30] [ERROR] Failed to insert products.json: {'message': "Could not find the table 'public.shopify_json_store' in the schema cache", 'code': 'PGRST205', 'hint': None, 'details': None}
+[2025-11-28T21:40:26.037990+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:40:26.044997+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:40:26.047033+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:40:26.049461+05:30] [SKIP] transactions.json is empty
+[2025-11-28T21:46:52.129298+05:30] API /upload-to-supabase called
+[2025-11-28T21:46:53.084374+05:30] [INFO] Reminder: ensure table 'shopify_json_store' exists in Supabase
+[2025-11-28T21:46:53.086562+05:30] [SKIP] collects.json is empty
+[2025-11-28T21:46:55.057573+05:30] [SUCCESS] Inserted customers.json into shopify_json_store
+[2025-11-28T21:46:55.059333+05:30] [SKIP] fulfillments.json is empty
+[2025-11-28T21:46:55.059333+05:30] [SKIP] inventory_items.json is empty
+[2025-11-28T21:46:55.059333+05:30] [SKIP] locations.json is empty
+[2025-11-28T21:46:55.447047+05:30] [SUCCESS] Inserted orders.json into shopify_json_store
+[2025-11-28T21:46:55.447047+05:30] [SKIP] price_rules.json is empty
+[2025-11-28T21:46:55.742602+05:30] [SUCCESS] Inserted products.json into shopify_json_store
+[2025-11-28T21:46:55.742602+05:30] [SKIP] refunds.json is empty
+[2025-11-28T21:46:55.742602+05:30] [SKIP] shipping_zones.json is empty
+[2025-11-28T21:46:55.742602+05:30] [SKIP] themes.json is empty
+[2025-11-28T21:46:55.742602+05:30] [SKIP] transactions.json is empty

@@ -1,0 +1,927 @@
+{
+  "timestamp": "2025-11-28T20:33:29.657807+05:30",
+  "data": [
+    {
+      "id": 9569613152486,
+      "created_at": "2025-11-15T20:52:32+05:30",
+      "updated_at": "2025-11-15T20:52:32+05:30",
+      "orders_count": 0,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": null,
+      "note": "",
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "",
+      "last_order_name": null,
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10373611880678,
+          "customer_id": 9569613152486,
+          "company": "tony_parliament",
+          "province": "Maharashtra",
+          "country": "India",
+          "province_code": "MH",
+          "country_code": "IN",
+          "country_name": "India",
+          "default": true
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": "2025-11-15T20:52:32+05:30"
+      },
+      "sms_marketing_consent": {
+        "state": "subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": "2025-11-15T20:52:32+05:30",
+        "consent_collected_from": "SHOPIFY"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9569613152486",
+      "default_address": {
+        "id": 10373611880678,
+        "customer_id": 9569613152486,
+        "company": "tony_parliament",
+        "province": "Maharashtra",
+        "country": "India",
+        "province_code": "MH",
+        "country_code": "IN",
+        "country_name": "India",
+        "default": true
+      }
+    },
+    {
+      "id": 9550282850534,
+      "created_at": "2025-11-09T00:09:46+05:30",
+      "updated_at": "2025-11-09T14:37:44+05:30",
+      "orders_count": 0,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": null,
+      "note": "",
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "",
+      "last_order_name": null,
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10361309069542,
+          "customer_id": 9550282850534,
+          "company": null,
+          "province": "Maharashtra",
+          "country": "India",
+          "province_code": "MH",
+          "country_code": "IN",
+          "country_name": "India",
+          "default": true
+        },
+        {
+          "id": 10360391467238,
+          "customer_id": 9550282850534,
+          "company": "",
+          "province": "",
+          "country": "India",
+          "province_code": null,
+          "country_code": "IN",
+          "country_name": "India",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": "2025-11-09T00:09:46+05:30"
+      },
+      "sms_marketing_consent": {
+        "state": "subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": "2025-11-09T00:09:46+05:30",
+        "consent_collected_from": "SHOPIFY"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9550282850534",
+      "default_address": {
+        "id": 10361309069542,
+        "customer_id": 9550282850534,
+        "company": null,
+        "province": "Maharashtra",
+        "country": "India",
+        "province_code": "MH",
+        "country_code": "IN",
+        "country_name": "India",
+        "default": true
+      }
+    },
+    {
+      "id": 9546712088806,
+      "created_at": "2025-11-07T17:31:14+05:30",
+      "updated_at": "2025-11-07T17:31:35+05:30",
+      "orders_count": 1,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": 6643048022246,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1004",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358038855910,
+          "customer_id": 9546712088806,
+          "company": null,
+          "province": "Texas",
+          "country": "United States",
+          "province_code": "TX",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        },
+        {
+          "id": 10358038823142,
+          "customer_id": 9546712088806,
+          "company": null,
+          "province": "Barcelona",
+          "country": "Spain",
+          "province_code": "B",
+          "country_code": "ES",
+          "country_name": "Spain",
+          "default": true
+        },
+        {
+          "id": 10358038167782,
+          "customer_id": 9546712088806,
+          "company": null,
+          "province": "Principado de Asturias",
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546712088806",
+      "default_address": {
+        "id": 10358038823142,
+        "customer_id": 9546712088806,
+        "company": null,
+        "province": "Barcelona",
+        "country": "Spain",
+        "province_code": "B",
+        "country_code": "ES",
+        "country_name": "Spain",
+        "default": true
+      }
+    },
+    {
+      "id": 9546712056038,
+      "created_at": "2025-11-07T17:31:11+05:30",
+      "updated_at": "2025-11-07T17:31:27+05:30",
+      "orders_count": 1,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": 6643047760102,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data, VIP",
+      "last_order_name": "#1001",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358038429926,
+          "customer_id": 9546712056038,
+          "company": null,
+          "province": null,
+          "country": "Germany",
+          "province_code": null,
+          "country_code": "DE",
+          "country_name": "Germany",
+          "default": false
+        },
+        {
+          "id": 10358038397158,
+          "customer_id": 9546712056038,
+          "company": null,
+          "province": null,
+          "country": "France",
+          "province_code": null,
+          "country_code": "FR",
+          "country_name": "France",
+          "default": true
+        },
+        {
+          "id": 10358038102246,
+          "customer_id": 9546712056038,
+          "company": null,
+          "province": "Basse-Normandie",
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546712056038",
+      "default_address": {
+        "id": 10358038397158,
+        "customer_id": 9546712056038,
+        "company": null,
+        "province": null,
+        "country": "France",
+        "province_code": null,
+        "country_code": "FR",
+        "country_name": "France",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711990502,
+      "created_at": "2025-11-07T17:31:09+05:30",
+      "updated_at": "2025-11-07T17:34:32+05:30",
+      "orders_count": 3,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": 6643050381542,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1013",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358041641190,
+          "customer_id": 9546711990502,
+          "company": null,
+          "province": "Barcelona",
+          "country": "Spain",
+          "province_code": "B",
+          "country_code": "ES",
+          "country_name": "Spain",
+          "default": false
+        },
+        {
+          "id": 10358040264934,
+          "customer_id": 9546711990502,
+          "company": null,
+          "province": null,
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": true
+        },
+        {
+          "id": 10358041510118,
+          "customer_id": 9546711990502,
+          "company": null,
+          "province": "Texas",
+          "country": "United States",
+          "province_code": "TX",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        },
+        {
+          "id": 10358038069478,
+          "customer_id": 9546711990502,
+          "company": null,
+          "province": "Oslo",
+          "country": "Norway",
+          "province_code": null,
+          "country_code": "NO",
+          "country_name": "Norway",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711990502",
+      "default_address": {
+        "id": 10358040264934,
+        "customer_id": 9546711990502,
+        "company": null,
+        "province": null,
+        "country": "Dominica",
+        "province_code": null,
+        "country_code": "DM",
+        "country_name": "Dominica",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711957734,
+      "created_at": "2025-11-07T17:31:07+05:30",
+      "updated_at": "2025-11-07T17:36:04+05:30",
+      "orders_count": 4,
+      "state": "disabled",
+      "total_spent": "309.90",
+      "last_order_id": 6643051823334,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1019",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358043541734,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": null,
+          "country": "Norway",
+          "province_code": null,
+          "country_code": "NO",
+          "country_name": "Norway",
+          "default": false
+        },
+        {
+          "id": 10358043508966,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": "Barcelona",
+          "country": "Spain",
+          "province_code": "B",
+          "country_code": "ES",
+          "country_name": "Spain",
+          "default": true
+        },
+        {
+          "id": 10358041739494,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": "England",
+          "country": "United Kingdom",
+          "province_code": "ENG",
+          "country_code": "GB",
+          "country_name": "United Kingdom",
+          "default": false
+        },
+        {
+          "id": 10358041706726,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": null,
+          "country": "Germany",
+          "province_code": null,
+          "country_code": "DE",
+          "country_name": "Germany",
+          "default": false
+        },
+        {
+          "id": 10358040232166,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": null,
+          "country": "France",
+          "province_code": null,
+          "country_code": "FR",
+          "country_name": "France",
+          "default": false
+        },
+        {
+          "id": 10358040199398,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": null,
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": false
+        },
+        {
+          "id": 10358038036710,
+          "customer_id": 9546711957734,
+          "company": null,
+          "province": "Marseille",
+          "country": "France",
+          "province_code": null,
+          "country_code": "FR",
+          "country_name": "France",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711957734",
+      "default_address": {
+        "id": 10358043508966,
+        "customer_id": 9546711957734,
+        "company": null,
+        "province": "Barcelona",
+        "country": "Spain",
+        "province_code": "B",
+        "country_code": "ES",
+        "country_name": "Spain",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711859430,
+      "created_at": "2025-11-07T17:31:04+05:30",
+      "updated_at": "2025-11-07T17:31:04+05:30",
+      "orders_count": 0,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": null,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": null,
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358038003942,
+          "customer_id": 9546711859430,
+          "company": null,
+          "province": "Barcelona",
+          "country": "Spain",
+          "province_code": "B",
+          "country_code": "ES",
+          "country_name": "Spain",
+          "default": true
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711859430",
+      "default_address": {
+        "id": 10358038003942,
+        "customer_id": 9546711859430,
+        "company": null,
+        "province": "Barcelona",
+        "country": "Spain",
+        "province_code": "B",
+        "country_code": "ES",
+        "country_name": "Spain",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711728358,
+      "created_at": "2025-11-07T17:31:02+05:30",
+      "updated_at": "2025-11-07T17:36:07+05:30",
+      "orders_count": 3,
+      "state": "disabled",
+      "total_spent": "877.85",
+      "last_order_id": 6643051856102,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1020",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358043476198,
+          "customer_id": 9546711728358,
+          "company": null,
+          "province": null,
+          "country": "Norway",
+          "province_code": null,
+          "country_code": "NO",
+          "country_name": "Norway",
+          "default": false
+        },
+        {
+          "id": 10358040101094,
+          "customer_id": 9546711728358,
+          "company": null,
+          "province": "Massachusetts",
+          "country": "United States",
+          "province_code": "MA",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": true
+        },
+        {
+          "id": 10358040068326,
+          "customer_id": 9546711728358,
+          "company": null,
+          "province": "Barcelona",
+          "country": "Spain",
+          "province_code": "B",
+          "country_code": "ES",
+          "country_name": "Spain",
+          "default": false
+        },
+        {
+          "id": 10358037905638,
+          "customer_id": 9546711728358,
+          "company": null,
+          "province": "California",
+          "country": "United States",
+          "province_code": "CA",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711728358",
+      "default_address": {
+        "id": 10358040101094,
+        "customer_id": 9546711728358,
+        "company": null,
+        "province": "Massachusetts",
+        "country": "United States",
+        "province_code": "MA",
+        "country_code": "US",
+        "country_name": "United States",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711662822,
+      "created_at": "2025-11-07T17:30:59+05:30",
+      "updated_at": "2025-11-07T17:35:58+05:30",
+      "orders_count": 6,
+      "state": "disabled",
+      "total_spent": "1037.95",
+      "last_order_id": 6643051692262,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1017",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358043345126,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": null,
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": false
+        },
+        {
+          "id": 10358040002790,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": null,
+          "country": "Norway",
+          "province_code": null,
+          "country_code": "NO",
+          "country_name": "Norway",
+          "default": true
+        },
+        {
+          "id": 10358038560998,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": null,
+          "country": "France",
+          "province_code": null,
+          "country_code": "FR",
+          "country_name": "France",
+          "default": false
+        },
+        {
+          "id": 10358037840102,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": "Texas",
+          "country": "United States",
+          "province_code": "TX",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        },
+        {
+          "id": 10358040330470,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": "Massachusetts",
+          "country": "United States",
+          "province_code": "MA",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        },
+        {
+          "id": 10358038593766,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": null,
+          "country": "Germany",
+          "province_code": null,
+          "country_code": "DE",
+          "country_name": "Germany",
+          "default": false
+        },
+        {
+          "id": 10358038790374,
+          "customer_id": 9546711662822,
+          "company": null,
+          "province": "California",
+          "country": "United States",
+          "province_code": "CA",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711662822",
+      "default_address": {
+        "id": 10358040002790,
+        "customer_id": 9546711662822,
+        "company": null,
+        "province": null,
+        "country": "Norway",
+        "province_code": null,
+        "country_code": "NO",
+        "country_name": "Norway",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711531750,
+      "created_at": "2025-11-07T17:30:56+05:30",
+      "updated_at": "2025-11-07T17:35:56+05:30",
+      "orders_count": 1,
+      "state": "disabled",
+      "total_spent": "120.00",
+      "last_order_id": 6643051593958,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": "#1016",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358043148518,
+          "customer_id": 9546711531750,
+          "company": null,
+          "province": null,
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": false
+        },
+        {
+          "id": 10358043115750,
+          "customer_id": 9546711531750,
+          "company": null,
+          "province": "England",
+          "country": "United Kingdom",
+          "province_code": "ENG",
+          "country_code": "GB",
+          "country_name": "United Kingdom",
+          "default": true
+        },
+        {
+          "id": 10358037709030,
+          "customer_id": 9546711531750,
+          "company": null,
+          "province": "Massachusetts",
+          "country": "United States",
+          "province_code": "MA",
+          "country_code": "US",
+          "country_name": "United States",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711531750",
+      "default_address": {
+        "id": 10358043115750,
+        "customer_id": 9546711531750,
+        "company": null,
+        "province": "England",
+        "country": "United Kingdom",
+        "province_code": "ENG",
+        "country_code": "GB",
+        "country_name": "United Kingdom",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711367910,
+      "created_at": "2025-11-07T17:30:54+05:30",
+      "updated_at": "2025-11-07T17:31:38+05:30",
+      "orders_count": 1,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": 6643048087782,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data, referral",
+      "last_order_name": "#1005",
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358038954214,
+          "customer_id": 9546711367910,
+          "company": null,
+          "province": null,
+          "country": "Dominica",
+          "province_code": null,
+          "country_code": "DM",
+          "country_name": "Dominica",
+          "default": true
+        },
+        {
+          "id": 10358037676262,
+          "customer_id": 9546711367910,
+          "company": null,
+          "province": "England",
+          "country": "United Kingdom",
+          "province_code": "ENG",
+          "country_code": "GB",
+          "country_name": "United Kingdom",
+          "default": false
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711367910",
+      "default_address": {
+        "id": 10358038954214,
+        "customer_id": 9546711367910,
+        "company": null,
+        "province": null,
+        "country": "Dominica",
+        "province_code": null,
+        "country_code": "DM",
+        "country_name": "Dominica",
+        "default": true
+      }
+    },
+    {
+      "id": 9546711335142,
+      "created_at": "2025-11-07T17:30:52+05:30",
+      "updated_at": "2025-11-07T17:30:52+05:30",
+      "orders_count": 0,
+      "state": "disabled",
+      "total_spent": "0.00",
+      "last_order_id": null,
+      "note": null,
+      "verified_email": true,
+      "multipass_identifier": null,
+      "tax_exempt": false,
+      "tags": "egnition-sample-data",
+      "last_order_name": null,
+      "currency": "INR",
+      "addresses": [
+        {
+          "id": 10358037610726,
+          "customer_id": 9546711335142,
+          "company": null,
+          "province": "Berlin",
+          "country": "Germany",
+          "province_code": null,
+          "country_code": "DE",
+          "country_name": "Germany",
+          "default": true
+        }
+      ],
+      "tax_exemptions": [],
+      "email_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null
+      },
+      "sms_marketing_consent": {
+        "state": "not_subscribed",
+        "opt_in_level": "single_opt_in",
+        "consent_updated_at": null,
+        "consent_collected_from": "OTHER"
+      },
+      "admin_graphql_api_id": "gid://shopify/Customer/9546711335142",
+      "default_address": {
+        "id": 10358037610726,
+        "customer_id": 9546711335142,
+        "company": null,
+        "province": "Berlin",
+        "country": "Germany",
+        "province_code": null,
+        "country_code": "DE",
+        "country_name": "Germany",
+        "default": true
+      }
+    }
+  ]
+}
